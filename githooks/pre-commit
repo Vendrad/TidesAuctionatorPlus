@@ -3,52 +3,15 @@
 # commit includes the latest sales history. The client writes the file when you log out or
 # type /reload, so commit after one of those to get the newest data.
 #
-# Enable it once per clone with:
+# Enable the hooks once per clone with:
 #   git config core.hooksPath githooks
 #
-# It looks for the game's _forever_ folder in this order:
-#   1. The folder set with: git config tides.wowPath "C:/Program Files (x86)/World of Warcraft/_forever_"
-#   2. The install this repo is in, when it's cloned into Interface/AddOns.
-#   3. The default install folders on Windows and macOS.
-# Git for Windows runs this with its own shell, where C:\ is /c/.
+# See wow-folder.sh for how the game's folder is found.
 
-repo=$(git rev-parse --show-toplevel) || exit 1
+. "$(dirname "$0")/wow-folder.sh"
 
-# Prints the first folder that has a WTF/Account folder inside it.
-find_game_folder() {
-  for folder in "$@"; do
-    if [ -n "$folder" ] && [ -d "$folder/WTF/Account" ]; then
-      echo "$folder"
-      return 0
-    fi
-  done
-  return 1
-}
-
-configured=$(git config --get tides.wowPath)
-if [ -n "$configured" ] && command -v cygpath >/dev/null 2>&1; then
-  configured=$(cygpath -u "$configured") # accepts C:\... paths on Windows
-fi
-
-# A folder that was set is the only one used, so a wrong setting isn't hidden by a fallback.
-if [ -n "$configured" ]; then
-  game=$(find_game_folder "$configured")
-else
-  game=$(find_game_folder \
-  "$repo/../../.." \
-  "/c/Program Files (x86)/World of Warcraft/_forever_" \
-  "/c/Program Files/World of Warcraft/_forever_" \
-  "/Applications/World of Warcraft/_forever_")
-fi
-
-if [ -z "$game" ]; then
-  echo "pre-commit: couldn't find the World of Warcraft _forever_ folder, so no saved data was" >&2
-  echo "copied. Set it with: git config tides.wowPath \"<path to _forever_>\"" >&2
-  if [ -n "$configured" ]; then
-    echo "(tides.wowPath is set to \"$configured\", which has no WTF/Account folder.)" >&2
-  fi
-  exit 0
-fi
+# Not finding the game shouldn't stop the commit.
+find_wow_folder || exit 0
 
 for source in "$game"/WTF/Account/*/SavedVariables/TidesAuctionatorPlus.lua; do
   [ -f "$source" ] || continue

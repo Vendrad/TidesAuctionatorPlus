@@ -1,0 +1,73 @@
+#!/bin/sh
+# Copies the sales data in the repo into the game's WTF folder, so the addon uses it.
+#
+#   sh githooks/copy-to-game --force
+#     Replaces the game's file with the repo's, even if the game's has sales the repo
+#     doesn't. Use it once on a new machine, or to choose the repo's copy over this one's.
+#
+#   sh githooks/copy-to-game --after-pull
+#     What the post-merge and post-rewrite hooks run after a pull. Only replaces the game's
+#     file when the pull changed it and the game's copy has nothing the repo didn't already
+#     have, so no sales recorded only on this machine are lost.
+#
+# It never runs while the game is running, and it backs up a file before replacing it, as
+# TidesAuctionatorPlus.lua.<date>-<time>.bak in the same folder.
+
+. "$(dirname "$0")/wow-folder.sh"
+
+mode=$1
+case "$mode" in
+  --force | --after-pull) ;;
+  *)
+    echo "Usage: sh githooks/copy-to-game --force" >&2
+    exit 1
+    ;;
+esac
+
+find_wow_folder || exit 1
+cd "$repo" || exit 1
+
+if game_is_running; then
+  echo "TidesAuctionatorPlus: the game is running, so its sales data wasn't updated." >&2
+  echo "Close the game, then run: sh githooks/copy-to-game --force" >&2
+  exit 1
+fi
+
+stamp=$(date +%Y%m%d-%H%M%S)
+
+for file in SavedVariables/*/TidesAuctionatorPlus.lua; do
+  [ -f "$file" ] || continue
+
+  account=$(basename "$(dirname "$file")")
+  if [ ! -d "$game/WTF/Account/$account" ]; then
+    echo "TidesAuctionatorPlus: skipped account $account, which has no folder in $game/WTF/Account." >&2
+    echo "Log in to it once, then run: sh githooks/copy-to-game --force" >&2
+    continue
+  fi
+
+  target="$game/WTF/Account/$account/SavedVariables/TidesAuctionatorPlus.lua"
+  if [ -f "$target" ] && cmp -s "$file" "$target"; then
+    continue # already the same
+  fi
+
+  if [ "$mode" = "--after-pull" ]; then
+    # Leave it alone if the pull didn't change it.
+    if git diff --quiet ORIG_HEAD HEAD -- "$file" 2>/dev/null; then
+      continue
+    fi
+    # Only replace a file that matches what the repo had before the pull.
+    if [ -f "$target" ] && ! git show "ORIG_HEAD:$file" 2>/dev/null | cmp -s - "$target"; then
+      echo "TidesAuctionatorPlus: the game's sales data for $account wasn't replaced, because it has" >&2
+      echo "sales that aren't in the repo. To keep them, commit and push from here first. To use the" >&2
+      echo "repo's copy instead (the game's is backed up), run: sh githooks/copy-to-game --force" >&2
+      continue
+    fi
+  fi
+
+  mkdir -p "$(dirname "$target")" || exit 1
+  if [ -f "$target" ]; then
+    cp "$target" "$target.$stamp.bak" || exit 1
+  fi
+  cp "$file" "$target" || exit 1
+  echo "TidesAuctionatorPlus: copied the sales data for $account into the game."
+done

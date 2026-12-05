@@ -1,0 +1,4 @@
+#!/bin/sh
+# After a pull (or merge), copies the repo's sales data into the game. See copy-to-game.
+sh "$(dirname "$0")/copy-to-game" --after-pull
+exit 0

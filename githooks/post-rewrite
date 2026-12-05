@@ -1,0 +1,6 @@
+#!/bin/sh
+# After "git pull --rebase", copies the repo's sales data into the game. See copy-to-game.
+if [ "$1" = "rebase" ]; then
+  sh "$(dirname "$0")/copy-to-game" --after-pull
+fi
+exit 0
