@@ -5,17 +5,52 @@
 #
 # Enable it once per clone with:
 #   git config core.hooksPath githooks
+#
+# It looks for the game's _forever_ folder in this order:
+#   1. The folder set with: git config tides.wowPath "C:/Program Files (x86)/World of Warcraft/_forever_"
+#   2. The install this repo is in, when it's cloned into Interface/AddOns.
+#   3. The default install folders on Windows and macOS.
+# Git for Windows runs this with its own shell, where C:\ is /c/.
 
 repo=$(git rev-parse --show-toplevel) || exit 1
 
-# The repo is Interface/AddOns/TidesAuctionatorPlus, so the client's data is three folders up.
-accounts="$repo/../../../WTF/Account"
-if [ ! -d "$accounts" ]; then
-  echo "pre-commit: no WTF/Account folder at $accounts, so no saved data was copied." >&2
+# Prints the first folder that has a WTF/Account folder inside it.
+find_game_folder() {
+  for folder in "$@"; do
+    if [ -n "$folder" ] && [ -d "$folder/WTF/Account" ]; then
+      echo "$folder"
+      return 0
+    fi
+  done
+  return 1
+}
+
+configured=$(git config --get tides.wowPath)
+if [ -n "$configured" ] && command -v cygpath >/dev/null 2>&1; then
+  configured=$(cygpath -u "$configured") # accepts C:\... paths on Windows
+fi
+
+# A folder that was set is the only one used, so a wrong setting isn't hidden by a fallback.
+if [ -n "$configured" ]; then
+  game=$(find_game_folder "$configured")
+else
+  game=$(find_game_folder \
+  "$repo/../../.." \
+  "/c/Program Files (x86)/World of Warcraft/_forever_" \
+  "/c/Program Files/World of Warcraft/_forever_" \
+  "/Applications/World of Warcraft/_forever_")
+fi
+
+if [ -z "$game" ]; then
+  echo "pre-commit: couldn't find the World of Warcraft _forever_ folder, so no saved data was" >&2
+  echo "copied. Set it with: git config tides.wowPath \"<path to _forever_>\"" >&2
+  if [ -n "$configured" ]; then
+    echo "(tides.wowPath is set to \"$configured\", which has no WTF/Account folder.)" >&2
+  fi
   exit 0
 fi
 
-for source in "$accounts"/*/SavedVariables/TidesAuctionatorPlus.lua; do
+for source in "$game"/WTF/Account/*/SavedVariables/TidesAuctionatorPlus.lua; do
   [ -f "$source" ] || continue
 
   account=$(basename "$(dirname "$(dirname "$source")")")
