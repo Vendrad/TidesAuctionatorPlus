@@ -1,0 +1,48 @@
+#!/bin/sh
+# Commits the game's latest sales data and pushes it to origin. Run it from anywhere:
+#   sh githooks/push-sales
+#
+# It makes an empty commit so the pre-commit hook runs and adds the saved data. If the data
+# hasn't changed since the last commit, that commit is undone, but anything not yet pushed
+# is still pushed. The game writes its data when you log out or type /reload.
+
+repo=$(git -C "$(dirname "$0")" rev-parse --show-toplevel) || exit 1
+cd "$repo" || exit 1
+
+if [ "$(git config --get core.hooksPath)" != "githooks" ]; then
+  echo "push-sales: the hooks aren't turned on in this clone. Run this first:" >&2
+  echo "  git config core.hooksPath githooks" >&2
+  exit 1
+fi
+
+if ! git diff --cached --quiet; then
+  echo "push-sales: you have other changes staged. Commit or unstage them first, so they" >&2
+  echo "don't end up in the sales data commit." >&2
+  exit 1
+fi
+
+if ! git commit --quiet --allow-empty -m "Update sales data"; then
+  echo "push-sales: the commit failed, so nothing was pushed." >&2
+  exit 1
+fi
+
+# The commit has no parent when it's the first one in the repo.
+if git rev-parse --quiet --verify HEAD~1 >/dev/null &&
+  git diff --quiet HEAD~1 HEAD; then
+  git reset --quiet --soft HEAD~1
+  echo "push-sales: the sales data hasn't changed since the last commit."
+else
+  echo "push-sales: committed the latest sales data."
+fi
+
+branch=$(git symbolic-ref --quiet --short HEAD) || {
+  echo "push-sales: you're not on a branch, so nothing was pushed." >&2
+  exit 1
+}
+
+if git push origin "$branch"; then
+  echo "push-sales: pushed $branch to origin."
+else
+  echo "push-sales: the push failed. If origin has newer commits, pull first, then run this again." >&2
+  exit 1
+fi
