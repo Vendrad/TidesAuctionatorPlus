@@ -3,11 +3,6 @@ TidesAuctionatorPlusDB = {
 ["thresholdPercent"] = 130,
 ["history"] = {
 ["Jacinth Circle of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 22000,
-["time"] = 1796803070,
-},
 ["log"] = {
 {
 ["type"] = "unsold",
@@ -21,18 +16,37 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802934,
 ["count"] = 1,
 },
+{
+["deposit"] = 86,
+["type"] = "sold",
+["time"] = 1796850324,
+["price"] = 22000,
+["money"] = 20986,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 1100,
 },
+},
+["lastListing"] = {
+["time"] = 1796803070,
+["count"] = 1,
+["buyout"] = 22000,
+},
+["link"] = "|cnIQ2:|Hitem:11969::::::::1:1491:::1:12728::::::|h[Jacinth Circle of Agility]|h|r",
 ["unsold"] = {
 ["items"] = 2,
 ["times"] = 2,
 },
-["link"] = "|cnIQ2:|Hitem:11969::::::::1:1491:::1:12728::::::|h[Jacinth Circle of Agility]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
 },
 ["Pristine Hide"] = {
 ["lastListing"] = {
+["buyout"] = 250,
 ["time"] = 1796592875,
 ["count"] = 3,
-["buyout"] = 250,
 },
 ["log"] = {
 {
@@ -54,9 +68,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Heavy Lamellar Pauldrons of Magic"] = {
 ["lastListing"] = {
+["time"] = 1796645219,
 ["count"] = 1,
 ["buyout"] = 13464,
-["time"] = 1796645219,
 },
 ["log"] = {
 {
@@ -110,9 +124,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Light Leather"] = {
 ["lastListing"] = {
+["buyout"] = 54,
 ["time"] = 1796731972,
 ["count"] = 1,
-["buyout"] = 54,
 },
 ["log"] = {
 {
@@ -193,9 +207,9 @@ TidesAuctionatorPlusDB = {
 },
 ["link"] = "|cnIQ1:|Hitem:2251::::::::1:1491:::::::::|h[Gooey Spider Leg]|h|r",
 ["lastListing"] = {
+["time"] = 1796718653,
 ["count"] = 2,
 ["buyout"] = 41,
-["time"] = 1796718653,
 },
 ["unsold"] = {
 ["items"] = 2,
@@ -224,17 +238,17 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["buyout"] = 3456,
 ["time"] = 1796731969,
 ["count"] = 1,
-["buyout"] = 3456,
 },
 ["link"] = "|cnIQ1:|Hitem:248688::::::::1:1491:::::::::|h[Waylaid Crate: Journeyman Textiles]|h|r",
 },
 ["Carnelian Loop of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 25070,
+["time"] = 1796850517,
 ["count"] = 1,
-["buyout"] = 18298,
-["time"] = 1796803084,
 },
 ["log"] = {
 {
@@ -249,18 +263,30 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802933,
 ["count"] = 1,
 },
+{
+["time"] = 1796850327,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850327,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 2,
-["times"] = 2,
+["items"] = 4,
+["times"] = 4,
 },
 ["link"] = "|cnIQ2:|Hitem:11972::::::::1:1491:::1:12728::::::|h[Carnelian Loop of Agility]|h|r",
 },
 ["Medium Leather"] = {
 ["lastListing"] = {
+["buyout"] = 144,
 ["time"] = 1796731985,
 ["count"] = 21,
-["buyout"] = 144,
 },
 ["log"] = {
 {
@@ -298,9 +324,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Champion's Greaves of the Bandit"] = {
 ["lastListing"] = {
+["time"] = 1796719566,
 ["count"] = 1,
 ["buyout"] = 19900,
-["time"] = 1796719566,
 },
 ["log"] = {
 {
@@ -318,9 +344,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Ornate Girdle of the Bandit"] = {
 ["lastListing"] = {
-["time"] = 1796731615,
+["buyout"] = 13496,
+["time"] = 1796850744,
 ["count"] = 1,
-["buyout"] = 18099,
 },
 ["log"] = {
 {
@@ -349,11 +375,6 @@ TidesAuctionatorPlusDB = {
 ["link"] = "|cnIQ2:|Hitem:10122::::::::1:1491::1:1:12751:1:28:5238:::::|h[Ornate Girdle of the Bandit]|h|r",
 },
 ["Basalt Ring of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 9835,
-["time"] = 1796803105,
-},
 ["log"] = {
 {
 ["type"] = "unsold",
@@ -367,18 +388,85 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796731533,
 ["count"] = 1,
 },
+{
+["deposit"] = 85,
+["type"] = "sold",
+["time"] = 1796850330,
+["price"] = 9835,
+["money"] = 9429,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 491,
 },
+{
+["deposit"] = 85,
+["type"] = "sold",
+["time"] = 1796850330,
+["price"] = 9835,
+["money"] = 9429,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 491,
+},
+},
+["lastListing"] = {
+["buyout"] = 19999,
+["time"] = 1796850537,
+["count"] = 1,
+},
+["link"] = "|cnIQ2:|Hitem:11996::::::::1:1491:::1:12728::::::|h[Basalt Ring of Agility]|h|r",
 ["unsold"] = {
 ["items"] = 2,
 ["times"] = 2,
 },
-["link"] = "|cnIQ2:|Hitem:11996::::::::1:1491:::1:12728::::::|h[Basalt Ring of Agility]|h|r",
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+},
+["Amber Hoop of Agility"] = {
+["lastListing"] = {
+["buyout"] = 11895,
+["time"] = 1796850507,
+["count"] = 1,
+},
+["log"] = {
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731535,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731535,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802934,
+["count"] = 1,
+},
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+},
+["unsold"] = {
+["items"] = 4,
+["times"] = 4,
+},
+["link"] = "|cnIQ2:|Hitem:11968::::::::1:1491::1:1:12728:1:28:6874:::::|h[Amber Hoop of Agility]|h|r",
 },
 ["Jazeraint Helm of the Bandit"] = {
 ["lastListing"] = {
+["time"] = 1796718639,
 ["count"] = 1,
 ["buyout"] = 15000,
-["time"] = 1796718639,
 },
 ["log"] = {
 {
@@ -408,9 +496,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Jazeraint Pauldrons of the Bandit"] = {
 ["lastListing"] = {
+["time"] = 1796718644,
 ["count"] = 1,
 ["buyout"] = 8800,
-["time"] = 1796718644,
 },
 ["log"] = {
 {
@@ -458,9 +546,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Headhunter's Headdress of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 26480,
 ["time"] = 1796594183,
 ["count"] = 1,
-["buyout"] = 26480,
 },
 ["log"] = {
 {
@@ -519,70 +607,6 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Barbarian War Axe of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 9999,
-["time"] = 1796803001,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731538,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802935,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802935,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 3,
-["times"] = 3,
-},
-["link"] = "|cnIQ2:|Hitem:3201::::::::1:1491:::1:12728::::::|h[Barbarian War Axe of Agility]|h|r",
-},
-["Amber Hoop of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 11800,
-["time"] = 1796803060,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731535,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731535,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802934,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 3,
-["times"] = 3,
-},
-["link"] = "|cnIQ2:|Hitem:11968::::::::1:1491::1:1:12728:1:28:6874:::::|h[Amber Hoop of Agility]|h|r",
-},
 ["Wild Leather Boots of Agility"] = {
 ["log"] = {
 {
@@ -615,9 +639,9 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["buyout"] = 13600,
 ["time"] = 1796592676,
 ["count"] = 1,
-["buyout"] = 13600,
 },
 ["link"] = "|cnIQ2:|Hitem:8213::::::::1:1491:::1:12728::::::|h[Wild Leather Boots of Agility]|h|r",
 ["unsold"] = {
@@ -629,17 +653,191 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
+["Barbarian War Axe of Agility"] = {
+["lastListing"] = {
+["buyout"] = 9799,
+["time"] = 1796850420,
+["count"] = 1,
+},
+["log"] = {
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731538,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802935,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802935,
+["count"] = 1,
+},
+{
+["time"] = 1796850329,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850329,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+},
+["unsold"] = {
+["items"] = 5,
+["times"] = 5,
+},
+["link"] = "|cnIQ2:|Hitem:3201::::::::1:1491:::1:12728::::::|h[Barbarian War Axe of Agility]|h|r",
+},
+["Scroll: STHENIC LUNATE"] = {
+["lastListing"] = {
+["buyout"] = 220,
+["time"] = 1796592790,
+["count"] = 1,
+},
+["log"] = {
+{
+["deposit"] = 3,
+["type"] = "sold",
+["time"] = 1796644736,
+["money"] = 212,
+["price"] = 220,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 11,
+},
+{
+["deposit"] = 3,
+["type"] = "sold",
+["time"] = 1796644736,
+["money"] = 212,
+["price"] = 220,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 11,
+},
+},
+["link"] = "|cnIQ1:|Hitem:211855::::::::1:1491:::::::::|h[Scroll: STHENIC LUNATE]|h|r",
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+},
 ["Murloc Eye"] = {
 ["sold"] = {
 ["items"] = 14,
 ["times"] = 2,
 },
 },
+["Huntsman's Shoulders of Agility"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["unsold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["listed"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Scroll of Agility"] = {
+["unsold"] = {
+["items"] = 4,
+["times"] = 4,
+},
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Cavalier Two-hander of Agility"] = {
+["log"] = {
+{
+["cut"] = 399,
+["type"] = "sold",
+["time"] = 1796592440,
+["character"] = "Coal-",
+["money"] = 8515,
+["count"] = 1,
+["price"] = 7998,
+["deposit"] = 916,
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644735,
+["character"] = "Coal-",
+},
+},
+["lastListing"] = {
+["time"] = 1796645160,
+["count"] = 1,
+["buyout"] = 6509,
+},
+["link"] = "|cnIQ2:|Hitem:3206::::::::1:1491:::1:12728::::::|h[Cavalier Two-hander of Agility]|h|r",
+["unsold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Brigade Circlet of the Bandit"] = {
+["lastListing"] = {
+["time"] = 1796718649,
+["count"] = 1,
+["buyout"] = 14344,
+},
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644730,
+["character"] = "Coal-",
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644730,
+["character"] = "Coal-",
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796718444,
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796718444,
+},
+},
+["unsold"] = {
+["items"] = 4,
+["times"] = 4,
+},
+["link"] = "|cnIQ2:|Hitem:9932::::::::1:1491:::1:12751::::::|h[Brigade Circlet of the Bandit]|h|r",
+},
 ["Raptor Egg"] = {
 ["lastListing"] = {
+["buyout"] = 136,
 ["time"] = 1796592906,
 ["count"] = 13,
-["buyout"] = 136,
 },
 ["log"] = {
 {
@@ -659,17 +857,61 @@ TidesAuctionatorPlusDB = {
 ["times"] = 3,
 },
 },
-["Ancient Pauldrons of the Bandit"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
+["Amethyst Band of Agility"] = {
+["lastListing"] = {
+["buyout"] = 20000,
+["time"] = 1796850514,
+["count"] = 1,
 },
+["log"] = {
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731534,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731534,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802933,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802934,
+["count"] = 1,
+},
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+},
+["unsold"] = {
+["items"] = 6,
+["times"] = 6,
+},
+["link"] = "|cnIQ2:|Hitem:11971::::::::1:1491:::1:12728::::::|h[Amethyst Band of Agility]|h|r",
 },
 ["Iridescent Pearl"] = {
 ["lastListing"] = {
+["buyout"] = 785,
 ["time"] = 1796592933,
 ["count"] = 1,
-["buyout"] = 785,
 },
 ["log"] = {
 {
@@ -689,25 +931,19 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Huntsman's Shoulders of Agility"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["unsold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["listed"] = {
-["items"] = 1,
-["times"] = 1,
+["Ranger Helm of the Bandit"] = {
+["link"] = "|cnIQ2:|Hitem:7479::::::::1:1491:::1:12751::::::|h[Ranger Helm of the Bandit]|h|r",
+["lastListing"] = {
+["buyout"] = 10999,
+["time"] = 1796851395,
+["count"] = 1,
 },
 },
 ["Soul Dust"] = {
 ["lastListing"] = {
+["buyout"] = 480,
 ["time"] = 1796592808,
 ["count"] = 5,
-["buyout"] = 480,
 },
 ["log"] = {
 {
@@ -729,9 +965,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Chieftain's Shoulders of the Bandit"] = {
 ["lastListing"] = {
+["time"] = 1796719612,
 ["count"] = 1,
 ["buyout"] = 19994,
-["time"] = 1796719612,
 },
 ["log"] = {
 {
@@ -767,9 +1003,9 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["buyout"] = 125,
 ["time"] = 1796592896,
 ["count"] = 2,
-["buyout"] = 125,
 },
 ["link"] = "|cnIQ1:|Hitem:3667::::::::1:1491:::::::::|h[Tender Crocolisk Meat]|h|r",
 ["unsold"] = {
@@ -781,181 +1017,11 @@ TidesAuctionatorPlusDB = {
 ["times"] = 2,
 },
 },
-["Scroll: STHENIC LUNATE"] = {
-["lastListing"] = {
-["time"] = 1796592790,
-["count"] = 1,
-["buyout"] = 220,
-},
-["log"] = {
-{
-["deposit"] = 3,
-["type"] = "sold",
-["time"] = 1796644736,
-["money"] = 212,
-["price"] = 220,
-["count"] = 1,
-["character"] = "Coal-",
-["cut"] = 11,
-},
-{
-["deposit"] = 3,
-["type"] = "sold",
-["time"] = 1796644736,
-["money"] = 212,
-["price"] = 220,
-["count"] = 1,
-["character"] = "Coal-",
-["cut"] = 11,
-},
-},
-["link"] = "|cnIQ1:|Hitem:211855::::::::1:1491:::::::::|h[Scroll: STHENIC LUNATE]|h|r",
-["sold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-},
-["Brigade Circlet of the Bandit"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 14344,
-["time"] = 1796718649,
-},
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644730,
-["character"] = "Coal-",
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644730,
-["character"] = "Coal-",
-},
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796718444,
-},
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796718444,
-},
-},
-["unsold"] = {
-["items"] = 4,
-["times"] = 4,
-},
-["link"] = "|cnIQ2:|Hitem:9932::::::::1:1491:::1:12751::::::|h[Brigade Circlet of the Bandit]|h|r",
-},
-["Scroll of Protection II"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Amethyst Band of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 21700,
-["time"] = 1796803079,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731534,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731534,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802933,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802934,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 4,
-["times"] = 4,
-},
-["link"] = "|cnIQ2:|Hitem:11971::::::::1:1491::11:1:12728::::::|h[Amethyst Band of Agility]|h|r",
-},
-["Engraved Pauldrons of the Bandit"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 28000,
-["time"] = 1796719482,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731537,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["link"] = "|cnIQ2:|Hitem:10237::::::::1:1491::1:1:12751:1:28:5251:::::|h[Engraved Pauldrons of the Bandit]|h|r",
-},
-["Medium Hide"] = {
-["lastListing"] = {
-["time"] = 1796592917,
-["count"] = 7,
-["buyout"] = 330,
-},
-["log"] = {
-{
-["deposit"] = 175,
-["type"] = "sold",
-["time"] = 1796644727,
-["money"] = 2370,
-["price"] = 2310,
-["count"] = 7,
-["character"] = "Coal-",
-["cut"] = 115,
-},
-},
-["link"] = "|cnIQ1:|Hitem:4232::::::::1:1491:::::::::|h[Medium Hide]|h|r",
-["sold"] = {
-["items"] = 13,
-["times"] = 2,
-},
-},
-["Scroll of Agility"] = {
-["unsold"] = {
-["items"] = 4,
-["times"] = 4,
-},
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
 ["Big Bear Meat"] = {
 ["lastListing"] = {
+["buyout"] = 240,
 ["time"] = 1796592913,
 ["count"] = 2,
-["buyout"] = 240,
 },
 ["log"] = {
 {
@@ -975,11 +1041,27 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
+["Gaea's Leggings of the Sorcerer"] = {
+["unsold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Scroll of Protection II"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
 ["Forest Hoop of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 24451,
+["time"] = 1796850579,
 ["count"] = 1,
-["buyout"] = 22366,
-["time"] = 1796803122,
 },
 ["log"] = {
 {
@@ -994,44 +1076,146 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802932,
 ["count"] = 1,
 },
+{
+["time"] = 1796850326,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850326,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 2,
-["times"] = 2,
+["items"] = 4,
+["times"] = 4,
 },
 ["link"] = "|cnIQ2:|Hitem:12011::::::::1:1491:::1:12728::::::|h[Forest Hoop of Agility]|h|r",
 },
-["Knight's Pauldrons of the Monkey"] = {
+["Swashbuckler's Eyepatch of the Bandit"] = {
 ["lastListing"] = {
+["buyout"] = 43500,
+["time"] = 1796594163,
 ["count"] = 1,
-["buyout"] = 11004,
-["time"] = 1796718586,
 },
+["log"] = {
+{
+["deposit"] = 2357,
+["type"] = "sold",
+["time"] = 1796644736,
+["money"] = 43682,
+["price"] = 43500,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 2175,
+},
+},
+["link"] = "|cnIQ2:|Hitem:10187::::::::1:1491::11:1:12751::::::|h[Swashbuckler's Eyepatch of the Bandit]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Medium Hide"] = {
+["lastListing"] = {
+["buyout"] = 330,
+["time"] = 1796592917,
+["count"] = 7,
+},
+["log"] = {
+{
+["deposit"] = 175,
+["type"] = "sold",
+["time"] = 1796644727,
+["money"] = 2370,
+["price"] = 2310,
+["count"] = 7,
+["character"] = "Coal-",
+["cut"] = 115,
+},
+},
+["link"] = "|cnIQ1:|Hitem:4232::::::::1:1491:::::::::|h[Medium Hide]|h|r",
+["sold"] = {
+["items"] = 13,
+["times"] = 2,
+},
+},
+["Widow Blade of Magic"] = {
+["link"] = "|cnIQ2:|Hitem:15217::::::::1:1491:::1:12917::::::|h[Widow Blade of Magic]|h|r",
 ["log"] = {
 {
 ["count"] = 1,
 ["type"] = "unsold",
-["time"] = 1796644732,
+["time"] = 1796291111,
 ["character"] = "Coal-",
 },
 {
+["type"] = "sold",
+["price"] = 69999,
+["cut"] = 3499,
 ["character"] = "Coal-",
-["type"] = "unsold",
+["time"] = 1796395541,
 ["count"] = 1,
-["time"] = 1796718442,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731541,
-["count"] = 1,
+["money"] = 72699,
+["buyer"] = "Териан Моркрейн",
+["deposit"] = 6199,
 },
 },
 ["unsold"] = {
-["items"] = 3,
-["times"] = 3,
+["items"] = 5,
+["times"] = 5,
 },
-["link"] = "|cnIQ2:|Hitem:7459::::::::1:1491:::1:12721::::::|h[Knight's Pauldrons of the Monkey]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Formidable Bracers of the Bandit"] = {
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+["listed"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Banded Cloak of Agility"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["log"] = {
+{
+["cut"] = 345,
+["type"] = "sold",
+["time"] = 1796233426,
+["character"] = "Coal-",
+["price"] = 6907,
+["count"] = 1,
+["money"] = 6796,
+["deposit"] = 234,
+},
+},
+["unsold"] = {
+["items"] = 7,
+["times"] = 7,
+},
+["listed"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Tree Frog Box"] = {
+["link"] = "|cnIQ1:|Hitem:11026::::::::1:1491::14:::::::|h[Tree Frog Box]|h|r",
+["lastListing"] = {
+["count"] = 1,
+["buyout"] = 11500,
+["time"] = 1796852805,
+},
 },
 ["Wolf Rider's Boots of Agility"] = {
 ["unsold"] = {
@@ -1045,9 +1229,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Jazeraint Cloak of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 4595,
+["time"] = 1796850695,
 ["count"] = 1,
-["buyout"] = 4668,
-["time"] = 1796803351,
 },
 ["log"] = {
 {
@@ -1074,19 +1258,20 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802930,
 ["count"] = 1,
 },
+{
+["time"] = 1796850325,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 4,
-["times"] = 4,
+["items"] = 5,
+["times"] = 5,
 },
 ["link"] = "|cnIQ2:|Hitem:9898::::::::1:1491::1:1:12728:1:28:5253:::::|h[Jazeraint Cloak of Agility]|h|r",
 },
 ["Cabalist Spaulders of the Bandit"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 10500,
-["time"] = 1796803323,
-},
 ["log"] = {
 {
 ["count"] = 1,
@@ -1142,12 +1327,31 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802931,
 ["count"] = 1,
 },
+{
+["deposit"] = 348,
+["type"] = "sold",
+["time"] = 1796850330,
+["price"] = 10500,
+["money"] = 10323,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 525,
 },
+},
+["lastListing"] = {
+["buyout"] = 17589,
+["time"] = 1796850645,
+["count"] = 1,
+},
+["link"] = "|cnIQ2:|Hitem:7532::::::::1:1491:::1:12751::::::|h[Cabalist Spaulders of the Bandit]|h|r",
 ["unsold"] = {
 ["items"] = 9,
 ["times"] = 9,
 },
-["link"] = "|cnIQ2:|Hitem:7532::::::::1:1491:::1:12751::::::|h[Cabalist Spaulders of the Bandit]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
 },
 ["Knightly Longsword of Magic"] = {
 ["log"] = {
@@ -1194,9 +1398,9 @@ TidesAuctionatorPlusDB = {
 },
 ["link"] = "|cnIQ2:|Hitem:864::::::::1:1491:::1:12917::::::|h[Knightly Longsword of Magic]|h|r",
 ["lastListing"] = {
+["time"] = 1796803010,
 ["count"] = 1,
 ["buyout"] = 12568,
-["time"] = 1796803010,
 },
 ["unsold"] = {
 ["items"] = 10,
@@ -1209,9 +1413,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Rotheap Innards"] = {
 ["lastListing"] = {
+["buyout"] = 800,
 ["time"] = 1796592946,
 ["count"] = 1,
-["buyout"] = 800,
 },
 ["log"] = {
 {
@@ -1231,81 +1435,77 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Waylaid Crate: Apprentice Herbs"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["log"] = {
-{
-["cut"] = 149,
-["type"] = "sold",
-["time"] = 1796802929,
-["character"] = "Coal-",
-["price"] = 2999,
-["count"] = 1,
-["money"] = 2851,
-["deposit"] = 1,
-},
-},
+["Swashbuckler's Shoulderpads of the Bandit"] = {
 ["lastListing"] = {
-["time"] = 1796731967,
+["buyout"] = 19900,
+["time"] = 1796850499,
 ["count"] = 1,
-["buyout"] = 2999,
-},
-["link"] = "|cnIQ1:|Hitem:248682::::::::1:1491:::::::::|h[Waylaid Crate: Apprentice Herbs]|h|r",
-},
-["Swashbuckler's Eyepatch of the Bandit"] = {
-["lastListing"] = {
-["time"] = 1796594163,
-["count"] = 1,
-["buyout"] = 43500,
 },
 ["log"] = {
 {
-["deposit"] = 2357,
-["type"] = "sold",
-["time"] = 1796644736,
-["money"] = 43682,
-["price"] = 43500,
-["count"] = 1,
+["type"] = "unsold",
 ["character"] = "Coal-",
-["cut"] = 2175,
+["time"] = 1796731538,
+["count"] = 1,
 },
-},
-["link"] = "|cnIQ2:|Hitem:10187::::::::1:1491::11:1:12751::::::|h[Swashbuckler's Eyepatch of the Bandit]|h|r",
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Widow Blade of Magic"] = {
-["link"] = "|cnIQ2:|Hitem:15217::::::::1:1491:::1:12917::::::|h[Widow Blade of Magic]|h|r",
-["log"] = {
 {
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802935,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802935,
+["count"] = 1,
+},
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
 ["count"] = 1,
 ["type"] = "unsold",
-["time"] = 1796291111,
-["character"] = "Coal-",
 },
 {
-["type"] = "sold",
-["price"] = 69999,
-["cut"] = 3499,
+["time"] = 1796850329,
 ["character"] = "Coal-",
-["time"] = 1796395541,
 ["count"] = 1,
-["money"] = 72699,
-["buyer"] = "Териан Моркрейн",
-["deposit"] = 6199,
+["type"] = "unsold",
 },
 },
 ["unsold"] = {
 ["items"] = 5,
 ["times"] = 5,
 },
+["link"] = "|cnIQ2:|Hitem:10189::::::::1:1491:::1:12751::::::|h[Swashbuckler's Shoulderpads of the Bandit]|h|r",
+},
+["Tangy Clam Meat"] = {
 ["sold"] = {
-["items"] = 1,
+["items"] = 7,
+["times"] = 2,
+},
+},
+["Small Flame Sac"] = {
+["lastListing"] = {
+["buyout"] = 2494,
+["time"] = 1796592924,
+["count"] = 3,
+},
+["log"] = {
+{
+["deposit"] = 150,
+["type"] = "sold",
+["time"] = 1796644726,
+["money"] = 7258,
+["price"] = 7482,
+["count"] = 3,
+["character"] = "Coal-",
+["cut"] = 374,
+},
+},
+["link"] = "|cnIQ1:|Hitem:4402::::::::1:1491:::::::::|h[Small Flame Sac]|h|r",
+["sold"] = {
+["items"] = 3,
 ["times"] = 1,
 },
 },
@@ -1327,37 +1527,61 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["time"] = 1796504323,
 ["count"] = 1,
 ["buyout"] = 25099,
-["time"] = 1796504323,
 },
 ["link"] = "|cnIQ2:|Hitem:8214::::::::1:1491:::1:12728::::::|h[Wild Leather Helmet of Agility]|h|r",
 },
-["Gaea's Leggings of the Sorcerer"] = {
+["Engraved Pauldrons of the Bandit"] = {
+["lastListing"] = {
+["time"] = 1796719482,
+["count"] = 1,
+["buyout"] = 28000,
+},
+["log"] = {
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731537,
+["count"] = 1,
+},
+},
 ["unsold"] = {
 ["items"] = 1,
 ["times"] = 1,
 },
+["link"] = "|cnIQ2:|Hitem:10237::::::::1:1491::1:1:12751:1:28:5251:::::|h[Engraved Pauldrons of the Bandit]|h|r",
+},
+["Light Hide"] = {
+["lastListing"] = {
+["buyout"] = 90,
+["time"] = 1796592939,
+["count"] = 3,
+},
+["log"] = {
+{
+["deposit"] = 30,
+["type"] = "sold",
+["time"] = 1796644729,
+["money"] = 287,
+["price"] = 270,
+["count"] = 3,
+["character"] = "Coal-",
+["cut"] = 13,
+},
+},
+["link"] = "|cnIQ1:|Hitem:783::::::::1:1491:::::::::|h[Light Hide]|h|r",
 ["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Formidable Bracers of the Bandit"] = {
-["sold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["listed"] = {
-["items"] = 1,
-["times"] = 1,
+["items"] = 6,
+["times"] = 3,
 },
 },
 ["Knightly Longsword of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 19098,
 ["time"] = 1796594136,
 ["count"] = 1,
-["buyout"] = 19098,
 },
 ["log"] = {
 {
@@ -1375,9 +1599,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Fen Ring of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 14900,
+["time"] = 1796850561,
 ["count"] = 1,
-["buyout"] = 13450,
-["time"] = 1796803118,
 },
 ["log"] = {
 {
@@ -1398,10 +1622,16 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802932,
 ["count"] = 1,
 },
+{
+["time"] = 1796850326,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 3,
-["times"] = 3,
+["items"] = 4,
+["times"] = 4,
 },
 ["link"] = "|cnIQ2:|Hitem:12010::::::::1:1491:::1:12728::::::|h[Fen Ring of Agility]|h|r",
 },
@@ -1463,6 +1693,12 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802931,
 ["count"] = 1,
 },
+{
+["time"] = 1796850326,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["link"] = "|cnIQ2:|Hitem:15177::::::::1:1491:::1:12751::::::|h[Potent Shoulders of the Bandit]|h|r",
 ["sold"] = {
@@ -1470,13 +1706,13 @@ TidesAuctionatorPlusDB = {
 ["times"] = 2,
 },
 ["lastListing"] = {
+["buyout"] = 19999,
+["time"] = 1796850625,
 ["count"] = 1,
-["buyout"] = 29999,
-["time"] = 1796803185,
 },
 ["unsold"] = {
-["items"] = 15,
-["times"] = 15,
+["items"] = 16,
+["times"] = 16,
 },
 ["listed"] = {
 ["items"] = 1,
@@ -1491,9 +1727,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Spinel Ring of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 20000,
+["time"] = 1796850510,
 ["count"] = 1,
-["buyout"] = 30000,
-["time"] = 1796803078,
 },
 ["log"] = {
 {
@@ -1514,10 +1750,22 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802934,
 ["count"] = 1,
 },
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850328,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 3,
-["times"] = 3,
+["items"] = 5,
+["times"] = 5,
 },
 ["link"] = "|cnIQ2:|Hitem:11970::::::::1:1491::1:1:12728:1:28:5245:::::|h[Spinel Ring of Agility]|h|r",
 },
@@ -1535,9 +1783,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Harpy Needler of Agility"] = {
 ["lastListing"] = {
+["time"] = 1796645150,
 ["count"] = 1,
 ["buyout"] = 39285,
-["time"] = 1796645150,
 },
 ["log"] = {
 {
@@ -1559,34 +1807,58 @@ TidesAuctionatorPlusDB = {
 },
 ["link"] = "|cnIQ2:|Hitem:15291::::::::1:1491::1:1:12728:1:28:5252:::::|h[Harpy Needler of Agility]|h|r",
 },
-["Silk Cloth"] = {
-["sold"] = {
-["items"] = 14,
-["times"] = 1,
-},
-},
-["Banded Cloak of Agility"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
+["Archer's Shoulderpads of the Monkey"] = {
+["lastListing"] = {
+["buyout"] = 9179,
+["time"] = 1796850677,
+["count"] = 1,
 },
 ["log"] = {
 {
-["cut"] = 345,
-["type"] = "sold",
-["time"] = 1796233426,
 ["character"] = "Coal-",
-["price"] = 6907,
+["type"] = "unsold",
 ["count"] = 1,
-["money"] = 6796,
-["deposit"] = 234,
+["time"] = 1796718442,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731540,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802930,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802930,
+["count"] = 1,
+},
+{
+["time"] = 1796850325,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850325,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
 },
 },
 ["unsold"] = {
-["items"] = 7,
-["times"] = 7,
+["items"] = 6,
+["times"] = 6,
 },
-["listed"] = {
+["link"] = "|cnIQ2:|Hitem:9863::::::::1:1491:::1:12721::::::|h[Archer's Shoulderpads of the Monkey]|h|r",
+},
+["Jadefire Epaulets of the Bandit"] = {
+["sold"] = {
 ["items"] = 1,
 ["times"] = 1,
 },
@@ -1607,9 +1879,9 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["time"] = 1796645248,
 ["count"] = 1,
 ["buyout"] = 10000,
-["time"] = 1796645248,
 },
 ["link"] = "|cnIQ2:|Hitem:7491::::::::1:1491::11:1:12751::::::|h[Captain's Shoulderguards of the Bandit]|h|r",
 ["unsold"] = {
@@ -1621,42 +1893,56 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Swashbuckler's Shoulderpads of the Bandit"] = {
+["Coral Band of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 19900,
+["time"] = 1796850522,
 ["count"] = 1,
-["buyout"] = 24900,
-["time"] = 1796803043,
 },
 ["log"] = {
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796731538,
+["time"] = 1796731534,
 ["count"] = 1,
 },
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796802935,
+["time"] = 1796802932,
 ["count"] = 1,
 },
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796802935,
+["time"] = 1796802933,
 ["count"] = 1,
+},
+{
+["time"] = 1796850327,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850327,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
 },
 },
 ["unsold"] = {
-["items"] = 3,
-["times"] = 3,
+["items"] = 5,
+["times"] = 5,
 },
-["link"] = "|cnIQ2:|Hitem:10189::::::::1:1491:::1:12751::::::|h[Swashbuckler's Shoulderpads of the Bandit]|h|r",
+["link"] = "|cnIQ2:|Hitem:11994::::::::1:1491:::1:12728::::::|h[Coral Band of Agility]|h|r",
 },
-["Tangy Clam Meat"] = {
-["sold"] = {
-["items"] = 7,
-["times"] = 2,
+["Wool Cloth"] = {
+["link"] = "|cnIQ1:|Hitem:2592::::::::1:1491:::::::::|h[Wool Cloth]|h|r",
+["lastListing"] = {
+["count"] = 19,
+["buyout"] = 144,
+["time"] = 1796852791,
 },
 },
 ["Cabalist Gloves of Agility"] = {
@@ -1724,9 +2010,9 @@ TidesAuctionatorPlusDB = {
 },
 ["link"] = "|cnIQ2:|Hitem:7408::::::::1:1491:::1:12751::::::|h[Infiltrator Shoulders of the Bandit]|h|r",
 ["lastListing"] = {
+["time"] = 1796718581,
 ["count"] = 1,
 ["buyout"] = 10000,
-["time"] = 1796718581,
 },
 ["unsold"] = {
 ["items"] = 3,
@@ -1747,14 +2033,10 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Cross Dagger of the Bandit"] = {
+["Cavalier Two-hander of Strength"] = {
 ["unsold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["sold"] = {
-["items"] = 2,
-["times"] = 2,
+["items"] = 5,
+["times"] = 5,
 },
 },
 ["Birchwood Maul of the Boar"] = {
@@ -1769,9 +2051,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Moss Agate"] = {
 ["lastListing"] = {
+["buyout"] = 630,
 ["time"] = 1796592816,
 ["count"] = 1,
-["buyout"] = 630,
 },
 ["log"] = {
 {
@@ -1815,16 +2097,28 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802936,
 ["count"] = 1,
 },
+{
+["time"] = 1796850329,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850329,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["lastListing"] = {
+["time"] = 1796802985,
 ["count"] = 1,
 ["buyout"] = 6600,
-["time"] = 1796802985,
 },
 ["link"] = "|cnIQ2:|Hitem:15249::::::::1:1491::1:1:12728:1:28:6874:::::|h[Polished Zweihander of Agility]|h|r",
 ["unsold"] = {
-["items"] = 2,
-["times"] = 2,
+["items"] = 4,
+["times"] = 4,
 },
 ["sold"] = {
 ["items"] = 1,
@@ -1833,9 +2127,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Linen Cloth"] = {
 ["lastListing"] = {
+["buyout"] = 25,
 ["time"] = 1796592882,
 ["count"] = 12,
-["buyout"] = 25,
 },
 ["log"] = {
 {
@@ -1912,9 +2206,9 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 ["lastListing"] = {
+["time"] = 1796644989,
 ["count"] = 1,
 ["buyout"] = 12670,
-["time"] = 1796644989,
 },
 ["unsold"] = {
 ["items"] = 8,
@@ -1933,9 +2227,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Kingsblood"] = {
 ["lastListing"] = {
+["buyout"] = 192,
 ["time"] = 1796592894,
 ["count"] = 1,
-["buyout"] = 192,
 },
 ["log"] = {
 {
@@ -1961,8 +2255,12 @@ TidesAuctionatorPlusDB = {
 ["times"] = 2,
 },
 },
-["Battlechaser's Greaves"] = {
-["link"] = "|cnIQ3:|Hitem:12555::::::::1:1491::1::1:28:5238:::::|h[Battlechaser's Greaves]|h|r",
+["Superior Tunic of the Bear"] = {
+["lastListing"] = {
+["buyout"] = 4900,
+["time"] = 1796731868,
+["count"] = 1,
+},
 ["log"] = {
 {
 ["character"] = "Coal-",
@@ -1971,277 +2269,15 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796718445,
 },
 {
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796718446,
-},
-{
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796731542,
+["time"] = 1796731541,
 ["count"] = 1,
 },
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796802931,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802931,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 5,
-["times"] = 5,
-},
-["lastListing"] = {
-["time"] = 1796731698,
-["count"] = 1,
-["buyout"] = 750000,
-},
-},
-["Swashbuckler's Bracers of Agility"] = {
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291110,
-["character"] = "Coal-",
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291110,
-["character"] = "Coal-",
-},
-{
-["time"] = 1796299003,
-["character"] = "Coal-",
-["count"] = 1,
-["type"] = "unsold",
-},
-{
-["cut"] = 825,
-["type"] = "sold",
-["time"] = 1796503675,
-["character"] = "Coal-",
-["price"] = 16500,
-["count"] = 1,
-["money"] = 16001,
-["deposit"] = 326,
-},
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796592439,
-},
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796592439,
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644734,
-["character"] = "Coal-",
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644734,
-["character"] = "Coal-",
-},
-},
-["link"] = "|cnIQ2:|Hitem:10184::::::::1:1491::1:1:12728:1:28:5252:::::|h[Swashbuckler's Bracers of Agility]|h|r",
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 14960,
-["time"] = 1796645213,
-},
-["unsold"] = {
-["items"] = 13,
-["times"] = 13,
-},
-["listed"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Scaled Cloak of the Monkey"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291113,
-["character"] = "Coal-",
-},
-{
-["cut"] = 154,
-["type"] = "sold",
-["time"] = 1796298186,
-["character"] = "Coal-",
-["price"] = 3099,
-["count"] = 1,
-["money"] = 3006,
-["deposit"] = 61,
-},
-},
-["unsold"] = {
-["items"] = 7,
-["times"] = 7,
-},
-["listed"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Light Hide"] = {
-["lastListing"] = {
-["time"] = 1796592939,
-["count"] = 3,
-["buyout"] = 90,
-},
-["log"] = {
-{
-["deposit"] = 30,
-["type"] = "sold",
-["time"] = 1796644729,
-["money"] = 287,
-["price"] = 270,
-["count"] = 3,
-["character"] = "Coal-",
-["cut"] = 13,
-},
-},
-["link"] = "|cnIQ1:|Hitem:783::::::::1:1491:::::::::|h[Light Hide]|h|r",
-["sold"] = {
-["items"] = 6,
-["times"] = 3,
-},
-},
-["Scroll: WUBBA WUBBA"] = {
-["sold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["log"] = {
-{
-["cut"] = 10,
-["type"] = "sold",
-["time"] = 1796802937,
-["character"] = "Coal-",
-["price"] = 200,
-["count"] = 1,
-["money"] = 191,
-["deposit"] = 1,
-},
-{
-["cut"] = 10,
-["type"] = "sold",
-["time"] = 1796802937,
-["character"] = "Coal-",
-["price"] = 200,
-["count"] = 1,
-["money"] = 191,
-["deposit"] = 1,
-},
-},
-["lastListing"] = {
-["time"] = 1796731961,
-["count"] = 1,
-["buyout"] = 200,
-},
-["link"] = "|cnIQ1:|Hitem:211784::::::::1:1491:::::::::|h[Scroll: WUBBA WUBBA]|h|r",
-},
-["Greenstone Circle of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 21500,
-["time"] = 1796803114,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731533,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802932,
-["count"] = 1,
-},
-},
-["unsold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["link"] = "|cnIQ2:|Hitem:11997::::::::1:1491:::1:12728::::::|h[Greenstone Circle of Agility]|h|r",
-},
-["Craftsman's Writ: Spider Silk Slippers"] = {
-["lastListing"] = {
-["time"] = 1796592801,
-["count"] = 1,
-["buyout"] = 5099,
-},
-["log"] = {
-{
-["deposit"] = 1,
-["type"] = "sold",
-["time"] = 1796644737,
-["money"] = 4846,
-["price"] = 5099,
-["count"] = 1,
-["character"] = "Coal-",
-["cut"] = 254,
-},
-},
-["link"] = "|cnIQ3:|Hitem:264055::::::::1:1491:::::::::|h[Craftsman's Writ: Spider Silk Slippers]|h|r",
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Cobalt Ring of Agility"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 14998,
-["time"] = 1796803094,
-},
-["log"] = {
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731534,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731534,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802933,
+["time"] = 1796731541,
 ["count"] = 1,
 },
 },
@@ -2249,242 +2285,7 @@ TidesAuctionatorPlusDB = {
 ["items"] = 3,
 ["times"] = 3,
 },
-["link"] = "|cnIQ2:|Hitem:11984::::::::1:1491::1:1:12728:1:28:5242:::::|h[Cobalt Ring of Agility]|h|r",
-},
-["Heavy Leather"] = {
-["lastListing"] = {
-["time"] = 1796731986,
-["count"] = 1,
-["buyout"] = 330,
-},
-["log"] = {
-{
-["deposit"] = 300,
-["type"] = "sold",
-["time"] = 1796644729,
-["money"] = 2466,
-["price"] = 2280,
-["count"] = 10,
-["character"] = "Coal-",
-["cut"] = 114,
-},
-{
-["cut"] = 16,
-["type"] = "sold",
-["time"] = 1796802929,
-["character"] = "Coal-",
-["price"] = 330,
-["count"] = 1,
-["money"] = 321,
-["deposit"] = 7,
-},
-},
-["link"] = "|cnIQ1:|Hitem:4234::::::::1:1491:::::::::|h[Heavy Leather]|h|r",
-["sold"] = {
-["items"] = 21,
-["times"] = 3,
-},
-},
-["Tracker's Leggings of the Monkey"] = {
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291112,
-["character"] = "Coal-",
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291112,
-["character"] = "Coal-",
-},
-{
-["type"] = "sold",
-["price"] = 12376,
-["cut"] = 618,
-["character"] = "Coal-",
-["time"] = 1796395545,
-["count"] = 1,
-["money"] = 12195,
-["buyer"] = "Käptn Hero",
-["deposit"] = 437,
-},
-},
-["unsold"] = {
-["items"] = 4,
-["times"] = 4,
-},
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Murloc Fin"] = {
-["sold"] = {
-["items"] = 10,
-["times"] = 1,
-},
-},
-["Warmonger's Chestpiece of Agility"] = {
-["sold"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Warmonger's Gauntlets of the Bandit"] = {
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796291111,
-["character"] = "Coal-",
-},
-{
-["time"] = 1796395546,
-["character"] = "Coal-",
-["count"] = 1,
-["type"] = "unsold",
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796503673,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796503673,
-["count"] = 1,
-},
-{
-["cut"] = 449,
-["type"] = "sold",
-["time"] = 1796592444,
-["character"] = "Coal-",
-["money"] = 9674,
-["count"] = 1,
-["price"] = 8999,
-["deposit"] = 1124,
-},
-{
-["cut"] = 449,
-["type"] = "sold",
-["time"] = 1796592444,
-["character"] = "Coal-",
-["money"] = 9674,
-["count"] = 1,
-["price"] = 8999,
-["deposit"] = 1124,
-},
-{
-["deposit"] = 1124,
-["type"] = "sold",
-["time"] = 1796644736,
-["money"] = 9674,
-["price"] = 8999,
-["count"] = 1,
-["character"] = "Coal-",
-["cut"] = 449,
-},
-{
-["deposit"] = 1124,
-["type"] = "sold",
-["time"] = 1796644736,
-["money"] = 9674,
-["price"] = 8999,
-["count"] = 1,
-["character"] = "Coal-",
-["cut"] = 449,
-},
-},
-["link"] = "|cnIQ2:|Hitem:9960::::::::1:1491:::1:12751::::::|h[Warmonger's Gauntlets of the Bandit]|h|r",
-["sold"] = {
-["items"] = 4,
-["times"] = 4,
-},
-["lastListing"] = {
-["time"] = 1796592786,
-["count"] = 1,
-["buyout"] = 8999,
-},
-["unsold"] = {
-["items"] = 10,
-["times"] = 10,
-},
-["listed"] = {
-["items"] = 1,
-["times"] = 1,
-},
-},
-["Silk-threaded Trousers"] = {
-["unsold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["sold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-},
-["Imposing Pants of Strength"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 13000,
-["time"] = 1796503858,
-},
-["log"] = {
-{
-["time"] = 1796299002,
-["character"] = "Coal-",
-["count"] = 1,
-["type"] = "unsold",
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796503672,
-["count"] = 1,
-},
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796592438,
-},
-},
-["unsold"] = {
-["items"] = 8,
-["times"] = 8,
-},
-["link"] = "|cnIQ2:|Hitem:15168::::::::1:1491::1:1:12732:1:28:5243:::::|h[Imposing Pants of Strength]|h|r",
-},
-["Tracker's Shoulderpads of the Bandit"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 9700,
-["time"] = 1796645448,
-},
-["log"] = {
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644730,
-["character"] = "Coal-",
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644730,
-["character"] = "Coal-",
-},
-},
-["unsold"] = {
-["items"] = 2,
-["times"] = 2,
-},
-["link"] = "|cnIQ2:|Hitem:9923::::::::1:1491::1:1:12751:1:28:6326:::::|h[Tracker's Shoulderpads of the Bandit]|h|r",
+["link"] = "|cnIQ2:|Hitem:9809::::::::1:1491:::1:12722::::::|h[Superior Tunic of the Bear]|h|r",
 },
 ["Ridge Cleaver of Agility"] = {
 ["log"] = {
@@ -2512,9 +2313,9 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["time"] = 1796718672,
 ["count"] = 1,
 ["buyout"] = 5499,
-["time"] = 1796718672,
 },
 ["link"] = "|cnIQ2:|Hitem:15230::::::::1:1491::1:1:12728:1:28:5237:::::|h[Ridge Cleaver of Agility]|h|r",
 ["unsold"] = {
@@ -2528,9 +2329,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Mercenary Blade of Magic"] = {
 ["lastListing"] = {
+["buyout"] = 12501,
 ["time"] = 1796731579,
 ["count"] = 1,
-["buyout"] = 12501,
 },
 ["log"] = {
 {
@@ -2611,17 +2412,73 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["count"] = 1,
 ["buyout"] = 29999,
 ["time"] = 1796397054,
-["count"] = 1,
 },
 ["link"] = "|cnIQ2:|Hitem:15175::::::::1:1491:::1:12728::::::|h[Potent Helmet of Agility]|h|r",
 },
-["Coral Band of Agility"] = {
+["Greenstone Circle of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 16470,
+["time"] = 1796850552,
 ["count"] = 1,
-["buyout"] = 22999,
-["time"] = 1796803097,
+},
+["log"] = {
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731533,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802932,
+["count"] = 1,
+},
+{
+["time"] = 1796850326,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+},
+["unsold"] = {
+["items"] = 3,
+["times"] = 3,
+},
+["link"] = "|cnIQ2:|Hitem:11997::::::::1:1491::1:1:12728::::::|h[Greenstone Circle of Agility]|h|r",
+},
+["Craftsman's Writ: Spider Silk Slippers"] = {
+["lastListing"] = {
+["buyout"] = 5099,
+["time"] = 1796592801,
+["count"] = 1,
+},
+["log"] = {
+{
+["deposit"] = 1,
+["type"] = "sold",
+["time"] = 1796644737,
+["money"] = 4846,
+["price"] = 5099,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 254,
+},
+},
+["link"] = "|cnIQ3:|Hitem:264055::::::::1:1491:::::::::|h[Craftsman's Writ: Spider Silk Slippers]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Cobalt Ring of Agility"] = {
+["lastListing"] = {
+["buyout"] = 21000,
+["time"] = 1796850519,
+["count"] = 1,
 },
 ["log"] = {
 {
@@ -2633,7 +2490,7 @@ TidesAuctionatorPlusDB = {
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796802932,
+["time"] = 1796731534,
 ["count"] = 1,
 },
 {
@@ -2642,15 +2499,450 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802933,
 ["count"] = 1,
 },
+{
+["time"] = 1796850327,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 3,
+["items"] = 4,
+["times"] = 4,
+},
+["link"] = "|cnIQ2:|Hitem:11984::::::::1:1491::1:1:12728:1:28:5242:::::|h[Cobalt Ring of Agility]|h|r",
+},
+["Scaled Cloak of the Monkey"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291113,
+["character"] = "Coal-",
+},
+{
+["cut"] = 154,
+["type"] = "sold",
+["time"] = 1796298186,
+["character"] = "Coal-",
+["price"] = 3099,
+["count"] = 1,
+["money"] = 3006,
+["deposit"] = 61,
+},
+},
+["unsold"] = {
+["items"] = 7,
+["times"] = 7,
+},
+["listed"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Tracker's Leggings of the Monkey"] = {
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291112,
+["character"] = "Coal-",
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291112,
+["character"] = "Coal-",
+},
+{
+["type"] = "sold",
+["price"] = 12376,
+["cut"] = 618,
+["character"] = "Coal-",
+["time"] = 1796395545,
+["count"] = 1,
+["money"] = 12195,
+["buyer"] = "Käptn Hero",
+["deposit"] = 437,
+},
+},
+["unsold"] = {
+["items"] = 4,
+["times"] = 4,
+},
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Murloc Fin"] = {
+["sold"] = {
+["items"] = 10,
+["times"] = 1,
+},
+},
+["Scroll: WUBBA WUBBA"] = {
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+["log"] = {
+{
+["cut"] = 10,
+["type"] = "sold",
+["time"] = 1796802937,
+["character"] = "Coal-",
+["price"] = 200,
+["count"] = 1,
+["money"] = 191,
+["deposit"] = 1,
+},
+{
+["cut"] = 10,
+["type"] = "sold",
+["time"] = 1796802937,
+["character"] = "Coal-",
+["price"] = 200,
+["count"] = 1,
+["money"] = 191,
+["deposit"] = 1,
+},
+},
+["lastListing"] = {
+["buyout"] = 200,
+["time"] = 1796731961,
+["count"] = 1,
+},
+["link"] = "|cnIQ1:|Hitem:211784::::::::1:1491:::::::::|h[Scroll: WUBBA WUBBA]|h|r",
+},
+["Warmonger's Gauntlets of the Bandit"] = {
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291111,
+["character"] = "Coal-",
+},
+{
+["time"] = 1796395546,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796503673,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796503673,
+["count"] = 1,
+},
+{
+["cut"] = 449,
+["type"] = "sold",
+["time"] = 1796592444,
+["character"] = "Coal-",
+["money"] = 9674,
+["count"] = 1,
+["price"] = 8999,
+["deposit"] = 1124,
+},
+{
+["cut"] = 449,
+["type"] = "sold",
+["time"] = 1796592444,
+["character"] = "Coal-",
+["money"] = 9674,
+["count"] = 1,
+["price"] = 8999,
+["deposit"] = 1124,
+},
+{
+["deposit"] = 1124,
+["type"] = "sold",
+["time"] = 1796644736,
+["money"] = 9674,
+["price"] = 8999,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 449,
+},
+{
+["deposit"] = 1124,
+["type"] = "sold",
+["time"] = 1796644736,
+["money"] = 9674,
+["price"] = 8999,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 449,
+},
+},
+["link"] = "|cnIQ2:|Hitem:9960::::::::1:1491:::1:12751::::::|h[Warmonger's Gauntlets of the Bandit]|h|r",
+["sold"] = {
+["items"] = 4,
+["times"] = 4,
+},
+["lastListing"] = {
+["buyout"] = 8999,
+["time"] = 1796592786,
+["count"] = 1,
+},
+["unsold"] = {
+["items"] = 10,
+["times"] = 10,
+},
+["listed"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Tracker's Shoulderpads of the Bandit"] = {
+["lastListing"] = {
+["time"] = 1796645448,
+["count"] = 1,
+["buyout"] = 9700,
+},
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644730,
+["character"] = "Coal-",
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644730,
+["character"] = "Coal-",
+},
+},
+["unsold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+["link"] = "|cnIQ2:|Hitem:9923::::::::1:1491::1:1:12751:1:28:6326:::::|h[Tracker's Shoulderpads of the Bandit]|h|r",
+},
+["Deviate Fish"] = {
+["link"] = "|cnIQ1:|Hitem:6522::::::::1:1491:::::::::|h[Deviate Fish]|h|r",
+["lastListing"] = {
+["count"] = 5,
+["buyout"] = 439,
+["time"] = 1796852780,
+},
+},
+["Silk-threaded Trousers"] = {
+["unsold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
+},
+["Imposing Pants of Strength"] = {
+["lastListing"] = {
+["time"] = 1796503858,
+["count"] = 1,
+["buyout"] = 13000,
+},
+["log"] = {
+{
+["time"] = 1796299002,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796503672,
+["count"] = 1,
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796592438,
+},
+},
+["unsold"] = {
+["items"] = 8,
+["times"] = 8,
+},
+["link"] = "|cnIQ2:|Hitem:15168::::::::1:1491::1:1:12732:1:28:5243:::::|h[Imposing Pants of Strength]|h|r",
+},
+["Warmonger's Chestpiece of Agility"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+},
+["Heavy Leather"] = {
+["lastListing"] = {
+["buyout"] = 330,
+["time"] = 1796731986,
+["count"] = 1,
+},
+["log"] = {
+{
+["deposit"] = 300,
+["type"] = "sold",
+["time"] = 1796644729,
+["money"] = 2466,
+["price"] = 2280,
+["count"] = 10,
+["character"] = "Coal-",
+["cut"] = 114,
+},
+{
+["cut"] = 16,
+["type"] = "sold",
+["time"] = 1796802929,
+["character"] = "Coal-",
+["price"] = 330,
+["count"] = 1,
+["money"] = 321,
+["deposit"] = 7,
+},
+},
+["link"] = "|cnIQ1:|Hitem:4234::::::::1:1491:::::::::|h[Heavy Leather]|h|r",
+["sold"] = {
+["items"] = 21,
 ["times"] = 3,
 },
-["link"] = "|cnIQ2:|Hitem:11994::::::::1:1491:::1:12728::::::|h[Coral Band of Agility]|h|r",
 },
-["Jadefire Epaulets of the Bandit"] = {
+["Battlechaser's Greaves"] = {
+["link"] = "|cnIQ3:|Hitem:12555::::::::1:1491::1::1:28:5238:::::|h[Battlechaser's Greaves]|h|r",
+["log"] = {
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796718445,
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796718446,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796731542,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802931,
+["count"] = 1,
+},
+{
+["type"] = "unsold",
+["character"] = "Coal-",
+["time"] = 1796802931,
+["count"] = 1,
+},
+},
+["unsold"] = {
+["items"] = 5,
+["times"] = 5,
+},
+["lastListing"] = {
+["buyout"] = 429999,
+["time"] = 1796850610,
+["count"] = 1,
+},
+},
+["Emblazoned Hat"] = {
+["link"] = "|cnIQ2:|Hitem:4048::::::::1:1491:::::::::|h[Emblazoned Hat]|h|r",
+["lastListing"] = {
+["count"] = 1,
+["buyout"] = 9900,
+["time"] = 1796852828,
+},
+},
+["Swashbuckler's Bracers of Agility"] = {
+["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291110,
+["character"] = "Coal-",
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796291110,
+["character"] = "Coal-",
+},
+{
+["time"] = 1796299003,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["cut"] = 825,
+["type"] = "sold",
+["time"] = 1796503675,
+["character"] = "Coal-",
+["price"] = 16500,
+["count"] = 1,
+["money"] = 16001,
+["deposit"] = 326,
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796592439,
+},
+{
+["character"] = "Coal-",
+["type"] = "unsold",
+["count"] = 1,
+["time"] = 1796592439,
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644734,
+["character"] = "Coal-",
+},
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644734,
+["character"] = "Coal-",
+},
+},
+["link"] = "|cnIQ2:|Hitem:10184::::::::1:1491::1:1:12728:1:28:5252:::::|h[Swashbuckler's Bracers of Agility]|h|r",
 ["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["lastListing"] = {
+["time"] = 1796645213,
+["count"] = 1,
+["buyout"] = 14960,
+},
+["unsold"] = {
+["items"] = 13,
+["times"] = 13,
+},
+["listed"] = {
 ["items"] = 1,
 ["times"] = 1,
 },
@@ -2671,9 +2963,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Tracker's Leggings of Strength"] = {
 ["lastListing"] = {
+["count"] = 1,
 ["buyout"] = 18900,
 ["time"] = 1796397087,
-["count"] = 1,
 },
 ["log"] = {
 {
@@ -2719,37 +3011,15 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Superior Tunic of the Bear"] = {
-["lastListing"] = {
-["time"] = 1796731868,
-["count"] = 1,
-["buyout"] = 4900,
-},
-["log"] = {
-{
-["character"] = "Coal-",
-["type"] = "unsold",
-["count"] = 1,
-["time"] = 1796718445,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731541,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796731541,
-["count"] = 1,
-},
-},
+["Cross Dagger of the Bandit"] = {
 ["unsold"] = {
-["items"] = 3,
-["times"] = 3,
+["items"] = 2,
+["times"] = 2,
 },
-["link"] = "|cnIQ2:|Hitem:9809::::::::1:1491:::1:12722::::::|h[Superior Tunic of the Bear]|h|r",
+["sold"] = {
+["items"] = 2,
+["times"] = 2,
+},
 },
 ["Viking Sword of Strength"] = {
 ["unsold"] = {
@@ -2757,17 +3027,11 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Cavalier Two-hander of Strength"] = {
-["unsold"] = {
-["items"] = 5,
-["times"] = 5,
-},
-},
 ["Fortified Spaulders of the Beast"] = {
 ["lastListing"] = {
+["time"] = 1796803338,
 ["count"] = 1,
 ["buyout"] = 4500,
-["time"] = 1796803338,
 },
 ["log"] = {
 {
@@ -2806,12 +3070,48 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802930,
 ["count"] = 1,
 },
+{
+["time"] = 1796850325,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
+{
+["time"] = 1796850325,
+["character"] = "Coal-",
+["count"] = 1,
+["type"] = "unsold",
+},
 },
 ["unsold"] = {
-["items"] = 6,
-["times"] = 6,
+["items"] = 8,
+["times"] = 8,
 },
 ["link"] = "|cnIQ2:|Hitem:9817::::::::1:1491:::1:12752::::::|h[Fortified Spaulders of the Beast]|h|r",
+},
+["Waylaid Crate: Apprentice Herbs"] = {
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
+["log"] = {
+{
+["cut"] = 149,
+["type"] = "sold",
+["time"] = 1796802929,
+["character"] = "Coal-",
+["price"] = 2999,
+["count"] = 1,
+["money"] = 2851,
+["deposit"] = 1,
+},
+},
+["lastListing"] = {
+["buyout"] = 2999,
+["time"] = 1796731967,
+["count"] = 1,
+},
+["link"] = "|cnIQ1:|Hitem:248682::::::::1:1491:::::::::|h[Waylaid Crate: Apprentice Herbs]|h|r",
 },
 ["Renegade Pauldrons of the Knight"] = {
 ["sold"] = {
@@ -2861,9 +3161,9 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["time"] = 1796645391,
 ["count"] = 3,
 ["buyout"] = 350,
-["time"] = 1796645391,
 },
 ["link"] = "|cnIQ2:|Hitem:249427::::::::1:1491:::::::::|h[Pristine Leather]|h|r",
 ["unsold"] = {
@@ -2876,11 +3176,6 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["Polished Zweihander of the Monkey"] = {
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 6600,
-["time"] = 1796802994,
-},
 ["log"] = {
 {
 ["type"] = "unsold",
@@ -2888,18 +3183,37 @@ TidesAuctionatorPlusDB = {
 ["time"] = 1796802936,
 ["count"] = 1,
 },
+{
+["deposit"] = 193,
+["type"] = "sold",
+["time"] = 1796850330,
+["price"] = 6600,
+["money"] = 6463,
+["count"] = 1,
+["character"] = "Coal-",
+["cut"] = 330,
 },
+},
+["lastListing"] = {
+["time"] = 1796802994,
+["count"] = 1,
+["buyout"] = 6600,
+},
+["link"] = "|cnIQ2:|Hitem:15249::::::::1:1491::1:1:12721:1:28:4549:::::|h[Polished Zweihander of the Monkey]|h|r",
 ["unsold"] = {
 ["items"] = 1,
 ["times"] = 1,
 },
-["link"] = "|cnIQ2:|Hitem:15249::::::::1:1491::1:1:12721:1:28:4549:::::|h[Polished Zweihander of the Monkey]|h|r",
+["sold"] = {
+["items"] = 1,
+["times"] = 1,
+},
 },
 ["Bandit Pants of the Monkey"] = {
 ["lastListing"] = {
+["buyout"] = 6995,
 ["time"] = 1796592699,
 ["count"] = 1,
-["buyout"] = 6995,
 },
 ["log"] = {
 {
@@ -2919,27 +3233,9 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Small Flame Sac"] = {
-["lastListing"] = {
-["time"] = 1796592924,
-["count"] = 3,
-["buyout"] = 2494,
-},
-["log"] = {
-{
-["deposit"] = 150,
-["type"] = "sold",
-["time"] = 1796644726,
-["money"] = 7258,
-["price"] = 7482,
-["count"] = 3,
-["character"] = "Coal-",
-["cut"] = 374,
-},
-},
-["link"] = "|cnIQ1:|Hitem:4402::::::::1:1491:::::::::|h[Small Flame Sac]|h|r",
+["Silk Cloth"] = {
 ["sold"] = {
-["items"] = 3,
+["items"] = 14,
 ["times"] = 1,
 },
 },
@@ -2949,13 +3245,19 @@ TidesAuctionatorPlusDB = {
 ["times"] = 1,
 },
 },
-["Archer's Shoulderpads of the Monkey"] = {
+["Knight's Pauldrons of the Monkey"] = {
 ["lastListing"] = {
+["time"] = 1796718586,
 ["count"] = 1,
-["buyout"] = 11879,
-["time"] = 1796803344,
+["buyout"] = 11004,
 },
 ["log"] = {
+{
+["count"] = 1,
+["type"] = "unsold",
+["time"] = 1796644732,
+["character"] = "Coal-",
+},
 {
 ["character"] = "Coal-",
 ["type"] = "unsold",
@@ -2965,27 +3267,15 @@ TidesAuctionatorPlusDB = {
 {
 ["type"] = "unsold",
 ["character"] = "Coal-",
-["time"] = 1796731540,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802930,
-["count"] = 1,
-},
-{
-["type"] = "unsold",
-["character"] = "Coal-",
-["time"] = 1796802930,
+["time"] = 1796731541,
 ["count"] = 1,
 },
 },
 ["unsold"] = {
-["items"] = 4,
-["times"] = 4,
+["items"] = 3,
+["times"] = 3,
 },
-["link"] = "|cnIQ2:|Hitem:9863::::::::1:1491:::1:12721::::::|h[Archer's Shoulderpads of the Monkey]|h|r",
+["link"] = "|cnIQ2:|Hitem:7459::::::::1:1491:::1:12721::::::|h[Knight's Pauldrons of the Monkey]|h|r",
 },
 ["Crusader's Pauldrons of Agility"] = {
 ["sold"] = {
@@ -2995,9 +3285,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Spider's Silk"] = {
 ["lastListing"] = {
+["buyout"] = 1149,
 ["time"] = 1796592889,
 ["count"] = 2,
-["buyout"] = 1149,
 },
 ["log"] = {
 {
@@ -3027,35 +3317,7 @@ TidesAuctionatorPlusDB = {
 ["times"] = 2,
 },
 },
-["Cavalier Two-hander of Agility"] = {
-["log"] = {
-{
-["cut"] = 399,
-["type"] = "sold",
-["time"] = 1796592440,
-["character"] = "Coal-",
-["money"] = 8515,
-["count"] = 1,
-["price"] = 7998,
-["deposit"] = 916,
-},
-{
-["count"] = 1,
-["type"] = "unsold",
-["time"] = 1796644735,
-["character"] = "Coal-",
-},
-},
-["lastListing"] = {
-["count"] = 1,
-["buyout"] = 6509,
-["time"] = 1796645160,
-},
-["link"] = "|cnIQ2:|Hitem:3206::::::::1:1491:::1:12728::::::|h[Cavalier Two-hander of Agility]|h|r",
-["unsold"] = {
-["items"] = 1,
-["times"] = 1,
-},
+["Ancient Pauldrons of the Bandit"] = {
 ["sold"] = {
 ["items"] = 1,
 ["times"] = 1,
@@ -3079,17 +3341,17 @@ TidesAuctionatorPlusDB = {
 },
 },
 ["lastListing"] = {
+["time"] = 1796503716,
 ["count"] = 1,
 ["buyout"] = 28900,
-["time"] = 1796503716,
 },
 ["link"] = "|cnIQ2:|Hitem:15215::::::::1:1491:::1:12917::::::|h[Furious Falchion of Magic]|h|r",
 },
 ["Peacebloom"] = {
 ["lastListing"] = {
+["buyout"] = 66,
 ["time"] = 1796592855,
 ["count"] = 2,
-["buyout"] = 66,
 },
 ["log"] = {
 {
@@ -3127,9 +3389,9 @@ TidesAuctionatorPlusDB = {
 },
 ["Sentinel Trousers of Agility"] = {
 ["lastListing"] = {
+["buyout"] = 11000,
 ["time"] = 1796594202,
 ["count"] = 1,
-["buyout"] = 11000,
 },
 ["log"] = {
 {
