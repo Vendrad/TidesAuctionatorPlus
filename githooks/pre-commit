@@ -1,7 +1,8 @@
 #!/bin/sh
 # Copies the addon's saved data from the WoW client into the repo and stages it, so every
-# commit includes the latest sales history. The client writes the file when you log out or
-# type /reload, so commit after one of those to get the newest data.
+# commit includes the latest sales history. Full AH scans are left out (see wow-folder.sh).
+# The client writes the file when you log out or type /reload, so commit after one of those
+# to get the newest data.
 #
 # Enable the hooks once per clone with:
 #   git config core.hooksPath githooks
@@ -20,7 +21,7 @@ for source in "$game"/WTF/Account/*/SavedVariables/TidesAuctionatorPlus.lua; do
   target="SavedVariables/$account/TidesAuctionatorPlus.lua"
 
   mkdir -p "$repo/SavedVariables/$account" &&
-    cp "$source" "$repo/$target" &&
+    without_scans "$source" >"$repo/$target" &&
     git -C "$repo" add -- "$target" || {
       echo "pre-commit: couldn't copy the saved data for $account." >&2
       exit 1

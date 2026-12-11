@@ -1,14 +1,15 @@
 ## Interface: 16001
 ## Title: Tides Auctionator Plus
-## Notes: Marks auctions priced close to (or below) vendor value, totals your auctions, and records each of your auctions that sells or comes back unsold.
+## Notes: Marks auctions priced close to (or below) vendor value, totals your auctions, records each of your auctions that sells or comes back unsold, and saves full auction house scans.
 ## Author: Tide
-## Version: 1.10.0
+## Version: 1.11.0
 ## Category: Auctions
-## Dependencies: Auctionator
-## SavedVariables: TidesAuctionatorPlusDB
+## OptionalDeps: Auctionator
+## SavedVariables: TidesAuctionatorPlusDB, TidesAuctionatorPlusScans
 
 Core.lua
 Options.lua
 History.lua
 Totals.lua
 LogWindow.lua
+Scanner.lua

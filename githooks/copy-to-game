@@ -11,7 +11,8 @@
 #     have, so no sales recorded only on this machine are lost.
 #
 # It never runs while the game is running, and it backs up a file before replacing it, as
-# TidesAuctionatorPlus.lua.<date>-<time>.bak in the same folder.
+# TidesAuctionatorPlus.lua.<date>-<time>.bak in the same folder. Full AH scans in the
+# game's file are kept, since the repo never has them (see wow-folder.sh).
 
 . "$(dirname "$0")/wow-folder.sh"
 
@@ -34,6 +35,9 @@ if game_is_running; then
 fi
 
 stamp=$(date +%Y%m%d-%H%M%S)
+# The game's file without its scans, which is what the repo's copy is compared with.
+current=$(mktemp) || exit 1
+trap 'rm -f "$current"' EXIT
 
 for file in SavedVariables/*/TidesAuctionatorPlus.lua; do
   [ -f "$file" ] || continue
@@ -46,7 +50,11 @@ for file in SavedVariables/*/TidesAuctionatorPlus.lua; do
   fi
 
   target="$game/WTF/Account/$account/SavedVariables/TidesAuctionatorPlus.lua"
-  if [ -f "$target" ] && cmp -s "$file" "$target"; then
+  : >"$current"
+  if [ -f "$target" ]; then
+    without_scans "$target" >"$current" || exit 1
+  fi
+  if [ -f "$target" ] && cmp -s "$file" "$current"; then
     continue # already the same
   fi
 
@@ -56,7 +64,7 @@ for file in SavedVariables/*/TidesAuctionatorPlus.lua; do
       continue
     fi
     # Only replace a file that matches what the repo had before the pull.
-    if [ -f "$target" ] && ! git show "ORIG_HEAD:$file" 2>/dev/null | cmp -s - "$target"; then
+    if [ -f "$target" ] && ! git show "ORIG_HEAD:$file" 2>/dev/null | cmp -s - "$current"; then
       echo "TidesAuctionatorPlus: the game's sales data for $account wasn't replaced, because it has" >&2
       echo "sales that aren't in the repo. To keep them, commit and push from here first. To use the" >&2
       echo "repo's copy instead (the game's is backed up), run: sh githooks/copy-to-game --force" >&2
@@ -67,7 +75,9 @@ for file in SavedVariables/*/TidesAuctionatorPlus.lua; do
   mkdir -p "$(dirname "$target")" || exit 1
   if [ -f "$target" ]; then
     cp "$target" "$target.$stamp.bak" || exit 1
+    { cat "$file" && scans_only "$target.$stamp.bak"; } >"$target" || exit 1
+  else
+    cp "$file" "$target" || exit 1
   fi
-  cp "$file" "$target" || exit 1
   echo "TidesAuctionatorPlus: copied the sales data for $account into the game."
 done

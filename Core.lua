@@ -173,6 +173,7 @@ events:SetScript("OnEvent", function(_, event, arg1)
 
     ns.RegisterOptions()
     ns.InitHistory()
+    ns.InitScanner()
     HookAuctionator()
     if C_AddOns.IsAddOnLoaded("Blizzard_AuctionHouseUI") then
       HookBlizzard()

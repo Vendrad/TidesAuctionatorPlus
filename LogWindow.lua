@@ -549,4 +549,12 @@ end
 
 SLASH_TIDESAUCTIONATORPLUS1 = "/tap"
 SLASH_TIDESAUCTIONATORPLUS2 = "/tides"
-SlashCmdList.TIDESAUCTIONATORPLUS = ns.ToggleLog
+-- /tap opens the log. /tap scan ... runs or controls full auction house scans.
+SlashCmdList.TIDESAUCTIONATORPLUS = function(message)
+  local command, args = message:match("^%s*(%S*)%s*(.-)%s*$")
+  if command:lower() == "scan" then
+    ns.ScanCommand(args:lower())
+  else
+    ns.ToggleLog()
+  end
+end

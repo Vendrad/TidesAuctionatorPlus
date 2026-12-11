@@ -68,3 +68,18 @@ game_is_running() {
     pgrep -f "_forever_/.*\.app/Contents/MacOS" >/dev/null 2>&1 # macOS
   fi
 }
+
+# The full AH scans (TidesAuctionatorPlusScans) share the saved data file with the sales
+# data but never go into the repo, and copying the repo's file into the game keeps them.
+# The game writes each saved variable as one top-level "Name = {" line followed by its
+# contents, so a variable runs until the next such line.
+
+# Prints the file without the scans.
+without_scans() {
+  awk '/^[A-Za-z_][A-Za-z0-9_]* = /{ skip = index($0, "TidesAuctionatorPlusScans = ") == 1 } !skip' "$1"
+}
+
+# Prints only the scans, or nothing if the file has none.
+scans_only() {
+  awk '/^[A-Za-z_][A-Za-z0-9_]* = /{ keep = index($0, "TidesAuctionatorPlusScans = ") == 1 } keep' "$1"
+}
