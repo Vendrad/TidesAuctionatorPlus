@@ -11,7 +11,8 @@
 #     have, so no sales recorded only on this machine are lost.
 #
 # It never runs while the game is running, and it backs up a file before replacing it, as
-# TidesAuctionatorPlus.lua.<date>-<time>.bak in the same folder. Full AH scans in the
+# TidesAuctionatorPlus.lua.<date>-<time>.bak in the same folder. It runs export-scans first,
+# so scans are archived before the file is touched. Any scans still in the
 # game's file are kept, since the repo never has them (see wow-folder.sh).
 
 . "$(dirname "$0")/wow-folder.sh"
@@ -33,6 +34,10 @@ if game_is_running; then
   echo "Close the game, then run: sh githooks/copy-to-game --force" >&2
   exit 1
 fi
+
+# Archive the scans before the game's file is replaced. If that fails they're still kept below.
+sh "$repo/githooks/export-scans" ||
+  echo "TidesAuctionatorPlus: the scans weren't exported (see above), but they're kept in the game's file." >&2
 
 stamp=$(date +%Y%m%d-%H%M%S)
 # The game's file without its scans, which is what the repo's copy is compared with.

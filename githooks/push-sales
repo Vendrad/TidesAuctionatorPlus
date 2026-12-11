@@ -21,6 +21,12 @@ if ! git diff --cached --quiet; then
   exit 1
 fi
 
+# Archive the full AH scans first and remove them from the game's file, so they don't pile up
+# there. The commit never has them either way. If the export fails, the scans stay in the
+# game's file and the sales data is still pushed.
+sh "$repo/githooks/export-scans" ||
+  echo "push-sales: the scans weren't exported (see above). The sales data is pushed anyway." >&2
+
 if ! git commit --quiet --allow-empty -m "Update sales data"; then
   echo "push-sales: the commit failed, so nothing was pushed." >&2
   exit 1

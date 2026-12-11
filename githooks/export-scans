@@ -1,0 +1,69 @@
+#!/bin/sh
+# Archives the full AH scans from the game's saved data into a SQLite database, then removes
+# them from the game's file so it stays small. Run it after you log out:
+#   sh githooks/export-scans          archive, then remove the scans from the game's file
+#   sh githooks/export-scans --keep   archive, but leave the scans in the game's file
+#
+# push-sales and copy-to-game run it first. It needs Python 3, and never runs while the
+# game is running. A scan is removed only once it's in the database, and running it again
+# adds nothing twice. The database is scans.sqlite in the repo's folder (it's never
+# committed), or the file set with: git config tides.scanDb "<path>"
+# See exporter/export_scans.py for what it does in detail.
+
+. "$(dirname "$0")/wow-folder.sh"
+
+case "$1" in
+  "" | --keep) ;;
+  *)
+    echo "Usage: sh githooks/export-scans [--keep]" >&2
+    exit 1
+    ;;
+esac
+
+find_wow_folder || exit 1
+
+if game_is_running; then
+  echo "export-scans: the game is running, so the scans weren't exported. Close it, then run:" >&2
+  echo "  sh githooks/export-scans" >&2
+  exit 1
+fi
+
+# The first Python 3 that has sqlite3. On Windows "python" can be a shortcut to the
+# Microsoft Store, which this check skips. A new install may not be on the PATH yet.
+find_python() {
+  for candidate in py python3 python \
+    "$LOCALAPPDATA"/Programs/Python/Python3*/python.exe \
+    "/c/Program Files"/Python3*/python.exe; do
+    if command -v "$candidate" >/dev/null 2>&1 &&
+      "$candidate" -c "import sqlite3, sys; sys.exit(sys.version_info < (3, 8))" >/dev/null 2>&1; then
+      python=$candidate
+      return 0
+    fi
+  done
+  return 1
+}
+
+if ! find_python; then
+  echo "export-scans: couldn't find Python 3, which the exporter needs. Install it with:" >&2
+  echo "  winget install --id Python.Python.3.13 -e" >&2
+  exit 1
+fi
+
+files=
+for file in "$game"/WTF/Account/*/SavedVariables/TidesAuctionatorPlus.lua; do
+  [ -f "$file" ] && grep -q '^TidesAuctionatorPlusScans = ' "$file" && files=1
+done
+if [ -z "$files" ]; then
+  echo "export-scans: no scans to export."
+  exit 0
+fi
+
+database=$(git config --get tides.scanDb)
+[ -n "$database" ] || database="$repo/scans.sqlite"
+
+keep=$1
+set --
+for file in "$game"/WTF/Account/*/SavedVariables/TidesAuctionatorPlus.lua; do
+  [ -f "$file" ] && set -- "$@" "$file"
+done
+"$python" "$repo/exporter/export_scans.py" --db "$database" $keep "$@"

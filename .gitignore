@@ -1,0 +1,3 @@
+scans.sqlite
+scans.sqlite-*
+__pycache__/
